@@ -1,3 +1,15 @@
+---
+title: "STAC67 Fall 2026 - Final Exam"
+date: 2026-12-02
+lastmod: 2026-12-02
+author: "Thibault Randrianarisoa"
+description: "What the STAC67 final exam covers, what to bring, and what is provided."
+hidemeta: true
+showToc: false
+_build:
+  list: never
+---
+
 <h2>Final exam: what to know, and what is provided</h2>
 
 <p>
