@@ -43,6 +43,7 @@ More details can be found in the [syllabus](STAC67H3F-2026_Fall_Syllabus-2026090
 
 ## Announcements
 
++ [Final exam cover](final-exam-coverage.html)
 + The midterm is on Saturday 24 October, 1:00 to 3:30 pm, in IA 1150: a handwritten exam, with one double-sided A4 aid sheet handwritten (meaning: with a pen on paper) and a non-programmable and non-communicating calculator are allowed. 
 + Lectures begin on September 9!
 
